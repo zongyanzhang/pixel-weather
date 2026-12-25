@@ -1,0 +1,1 @@
+Data: GeoNames cities500, admin1CodesASCII, admin2Codes, countryInfo. https://download.geonames.org/export/dump/readme.txt . CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Filtered, localized, converted to compact lookup index. Nearest populated place; not an administrative boundary lookup. Records: 176658

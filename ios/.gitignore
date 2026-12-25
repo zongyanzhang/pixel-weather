@@ -1,0 +1,7 @@
+PixelWeather/Web/
+DerivedData/
+build/
+*.xcarchive
+*.ipa
+xcuserdata/
+*.xcuserstate

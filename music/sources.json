@@ -1,0 +1,97 @@
+[
+  {
+    "title": "CC0 Lofi 1",
+    "artist": "Holizna Radio / HoliznaCC0",
+    "license": "CC0 1.0 Universal",
+    "source": "https://www.patreon.com/Holizna/posts/cc0-lo-fi-public-123291910",
+    "attachment": "https://www.patreon.com/file?h=123291910&m=428922232",
+    "originalSHA256": "df8a2be734c99b6c3b69ae74ebd1c4923482a7c5ab952b92d7aa11f91c3b1042",
+    "packagedSHA256": "5f0f65b4e2498d108be44bcfcee8916decedf01a4b50627e05b11e6ee248ae2b",
+    "file": "lofi1.ogg",
+    "measuredLUFS": -10.54,
+    "measuredTruePeakDB": 0.59,
+    "playbackGain": 0.2382,
+    "displayTitle": "CC0 Lofi 1",
+    "pool": "weather"
+  },
+  {
+    "title": "CC0 Lofi 2",
+    "artist": "Holizna Radio / HoliznaCC0",
+    "license": "CC0 1.0 Universal",
+    "source": "https://www.patreon.com/Holizna/posts/cc0-lo-fi-public-123291910",
+    "attachment": "https://www.patreon.com/file?h=123291910&m=428922233",
+    "originalSHA256": "8ab5305c3604ae4fe67f076aa6f00697b4eeaabad457bbfbf8326b76395d2d67",
+    "packagedSHA256": "e1254268dbda15da079304b9bc0f1161f6e0be3c0c0dc4731fdf276ddf29f58b",
+    "file": "lofi2.ogg",
+    "measuredLUFS": -13.16,
+    "measuredTruePeakDB": 1.34,
+    "playbackGain": 0.3221,
+    "displayTitle": "CC0 Lofi 2",
+    "pool": "weather"
+  },
+  {
+    "title": "Bach: Prelude No. 1 in C major, BWV 846",
+    "artist": "Kimiko Ishizaka",
+    "composer": "Johann Sebastian Bach",
+    "license": "CC0 1.0 Universal (recording); public-domain Bach composition",
+    "source": "https://commons.wikimedia.org/wiki/File:Kimiko_Ishizaka_-_Bach_-_Well-Tempered_Clavier,_Book_1_-_01_Prelude_No._1_in_C_major,_BWV_846.ogg",
+    "official": "https://kimikoishizaka.bandcamp.com/album/bach-well-tempered-clavier-book-1",
+    "attachment": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Kimiko_Ishizaka_-_Bach_-_Well-Tempered_Clavier%2C_Book_1_-_01_Prelude_No._1_in_C_major%2C_BWV_846.ogg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "originalSHA256": "abce13d492fbc909db3a00b27c66774220441bb31903f93cf2aef2d4084d93d2",
+    "packagedSHA256": "8f914416a723e865ec3b7c76fbab11dbd222000e8d86c466e4151bbc5c819bef",
+    "file": "piano-prelude.ogg",
+    "constantGainDB": 8.14,
+    "playbackGain": 1.0,
+    "displayTitle": "巴赫 · C大调前奏曲",
+    "pool": "weather"
+  },
+  {
+    "title": "Silent Night, Holy Night",
+    "displayTitle": "平安夜 · 钢片琴",
+    "artist": "Felix Arndt (Victor 17842-B; recorded 1914, published 1915)",
+    "composer": "Franz Xaver Gruber (1818)",
+    "license": "Public domain: historical recording published 1915 (US Music Modernization Act); composition public domain",
+    "source": "https://www.loc.gov/item/jukebox-11978/",
+    "official": "https://americanhistory.si.edu/collections/object/nmah_672203",
+    "publicationEvidence": "https://www.worldradiohistory.com/Archive-Talking-Machine/10s/Talking-Machine-1915-11.pdf#page=93",
+    "attachment": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_17842_01_b15559_02/dlc_victor_17842_01_b15559_02.mp3",
+    "originalSHA256": "def7401d1ffadb93c987714ac3e0bc09cc2152ef3120bfec9c2ab3a057bba5a1",
+    "packagedSHA256": "281ba152014ecda70e4006842c6678daec6dd319bc286da8060c8e9a02683913",
+    "file": "christmas-silent-night.ogg",
+    "measuredLUFS": -18.4,
+    "measuredTruePeakDB": -3.69,
+    "playbackGain": 0.5888,
+    "duration": 116,
+    "note": "Library of Congress, National Jukebox. Original celesta recording; gentle high/low-pass only, no sampled modern arrangement.",
+    "pool": "christmas"
+  },
+  {
+    "title": "Jingle Bells (Songs of Service 1918, No. 139)",
+    "displayTitle": "铃儿响叮当 · 1918 钟琴版",
+    "artist": "Pixel Weather (new celesta, soft piano and light sleigh-bell rendering)",
+    "composer": "James Pierpont (1857); Henry S. Sawyer arrangement (1911, printed 1918)",
+    "license": "Public domain 1911 arrangement, 1918 published edition (Hymnary PD); new rendering dedicated CC0 1.0 Universal",
+    "source": "https://hymnary.org/hymn/SoS1918/139",
+    "attachment": "https://hymnary.org/page/fetch/SoS1918/228/high",
+    "scorePages": [
+      {
+        "url": "https://hymnary.org/page/fetch/SoS1918/227/high",
+        "sha256": "3909b1eb24dfd57a55e2cbc10a6a27f54f288f8e57c851d9b306198285fe300c"
+      },
+      {
+        "url": "https://hymnary.org/page/fetch/SoS1918/228/high",
+        "sha256": "9495d1a50b4403de43c77a5b7a7e148594e175a77f34adba1a66edf375fe40dd"
+      }
+    ],
+    "originalSHA256": "26c3fc63d1efda69da31947e35c4ad29392fb818e7529088dce29b250de8dd78",
+    "originalHashNote": "uncompressed newly rendered WAV bytes (not downloaded audio)",
+    "packagedSHA256": "9ecac9b5534874404e5f37423334b4768576d1391f662c4f864a1df5993ea0a0",
+    "file": "christmas-jingle-bells.ogg",
+    "measuredLUFS": -16.4,
+    "measuredTruePeakDB": -5.82,
+    "playbackGain": 0.4677,
+    "duration": 53.12,
+    "note": "Complete printed chorus with both repeat endings, four transcribed score voices, G major, Allegretto 112 BPM, three repetitions. Original score asks for jingling glass accompaniment; light additive sleigh-jingle effects are newly generated. No external recording, copyrighted modern arrangement, vocal or sample. Score actually read and archived by hash.",
+    "pool": "christmas"
+  }
+]

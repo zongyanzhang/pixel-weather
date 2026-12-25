@@ -1,0 +1,233 @@
+*{box-sizing:border-box}html{background:#203733;color-scheme:dark}body{margin:0;background:#203733;color:#e8ecce;font:13px "Microsoft YaHei UI","Microsoft YaHei",sans-serif}main{max-width:660px;margin:auto;background:#243e3a}button,input{font:inherit}button{cursor:pointer;color:inherit;background:none;border:0}button:focus-visible,#timeline:focus-visible,input:focus-visible{outline:2px solid #f1ca81;outline-offset:1px}button:disabled{opacity:.28;cursor:default}header{height:39px;display:flex;align-items:center;gap:10px;padding:0 14px;background:#b8c9a9;color:#2a473e;border-bottom:3px solid #79978b}.brand{display:flex;align-items:center;gap:9px;font-size:13px;letter-spacing:2px;font-weight:bold}.issue,.eyebrow,.plate,.cap>span,.axis,.reading,.statusline,.tag,footer{font-family:Consolas,"Microsoft YaHei UI",monospace}.issue{margin-left:auto;font-size:10px;letter-spacing:1.2px}.mark{display:block;width:17px;height:15px;position:relative;background:linear-gradient(135deg,transparent 45%,#426555 46%) 0 0/9px 13px no-repeat,linear-gradient(45deg,#426555 49%,transparent 50%) 9px 0/8px 13px no-repeat;border-bottom:2px solid #426555}.mark:after{content:"";position:absolute;right:0;width:4px;height:4px;top:0;background:#f0e0a6}#refresh{padding:0 2px;font-size:20px}.picture{position:relative;aspect-ratio:240 / 205;overflow:hidden;border-bottom:3px solid #769388;background:#687f8d}.picture:before{content:"";display:block;padding-top:85.4%}#art{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}.vellum{position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,41,49,.62),rgba(18,41,49,.21) 25%,transparent 52%,transparent 85%,rgba(16,37,40,.32));pointer-events:none}.station{position:absolute;top:15px;left:17px;color:#fff4d7}.eyebrow{font-size:9px;letter-spacing:1.8px;color:#eeeccf}.station button{font-weight:800;padding:0;margin:4px 0;font-size:29px;letter-spacing:2px;text-shadow:1px 2px #34585877;line-height:1.3;text-align:left}.station button small{font-size:16px;vertical-align:middle;opacity:.9}.stamp{font-size:11px;letter-spacing:.8px}.weatherword{margin-top:7px;line-height:1.4;font-size:13px}.reading{position:absolute;top:17px;right:15px;color:#fff0cd;text-align:right;display:flex;align-items:flex-end;flex-direction:column}.reading canvas{width:115px;height:42px;image-rendering:pixelated}.reading #clock{font-size:18px;font-weight:bold;letter-spacing:2px;line-height:1.5}.reading #measure{font-size:10px;color:#e7eacd;letter-spacing:.5px}.plate{position:absolute;bottom:10px;left:13px;right:13px;display:flex;align-items:center;justify-content:space-between;color:#f3efd5;font-size:10px;letter-spacing:1.1px}.plate>span:first-child{background:rgba(27,55,47,.76);padding:4px 8px;border:1px solid #c0cbb465}.plate i{display:inline-block;width:5px;height:5px;background:#e8ca83;margin:0 5px 1px 0}.desk{padding:0 13px 10px}.statusline{display:flex;gap:2px;justify-content:space-between;align-items:center;font-size:10px;color:#b2c9ba;padding:9px 2px;line-height:1.6}.statusline #status:before{content:"";display:inline-block;width:6px;height:6px;background:#9bc490;margin-right:6px}.statusline #status[data-mode="demo"]:before,.statusline #status[data-mode="cache"]:before{background:#e6b274}.statusline #updated{color:#b7c7ad}.card{padding:10px 11px 8px;background:#314d45;border:1px solid #61796b;border-radius:5px}.cap{display:flex;align-items:center;gap:7px;min-height:21px}.cap>b{font-size:13px;letter-spacing:1px}.cap>span,.tag{font-size:9px;letter-spacing:1px;color:#a5bca9}.nav{margin-left:auto;display:flex;align-items:center;gap:2px}.nav button{padding:0 5px}.nav #dayBtn{font-size:11px}.nav button:not(#dayBtn){font:18px Consolas}.controls{display:flex;align-items:center;gap:4px}.controls span{color:#c6d2b7;margin-right:auto;font-size:10px}.controls button,#searchForm button{font-size:11px;padding:3px 7px;border:1px solid #758c76;border-radius:3px;color:#e7eacc}.controls button:hover,#themes button:hover,#presets button:hover{background:#536c59}#timeline{padding:5px 1px;cursor:ew-resize;touch-action:none;user-select:none}#bars{height:47px;display:flex;gap:2px;align-items:flex-end;border-bottom:1px solid #698272;background:repeating-linear-gradient(to top,transparent 0px,transparent 13px,#a6bb9e20 14px,transparent 15px)}.bar{flex:1;min-width:0;background:#829b7e;border-top:2px solid #b1c29a;position:relative}.bar[data-solar]:before{content:attr(data-solar);position:absolute;top:-12px;left:0;color:#edcf89;font:10px Consolas}.bar.night{background:#577b77;border-top-color:#81a49a}.bar.sel{background:#f0c27b;border-top-color:#ffebad}.bar.sel:after{content:"";position:absolute;bottom:-4px;left:50%;width:4px;height:4px;margin-left:-2px;background:#f1c579}.axis{display:flex;justify-content:space-between;color:#b3c5ae;font-size:9px;padding-top:3px}.scapes,.week{margin:11px 1px 0}.scapes .cap,.week .cap{margin-bottom:5px}#themes{display:flex;gap:4px}#themes button{flex:1;background:#304a42;border:1px solid #4f6a5d;border-radius:3px;min-height:29px;font-size:12px}#themes button.on{background:#c5d2ae;color:#2e473e;border-color:#d2d8b5;font-weight:bold}#days{background:#2c463f;border:1px solid #526e5e;border-radius:4px;overflow:hidden}#days button{width:100%;padding:6px 8px;text-align:left;display:grid;grid-template-columns:1fr 1.05fr .9fr;align-items:center;gap:5px;border-bottom:1px dotted #577063;font-size:12px}#days button:last-child{border-bottom:0}#days button.on{background:#3b5548}#days .low{margin-left:auto;text-align:right;color:#d1dabc}#days button small{font:10px Consolas;color:#b5c6ae;padding-left:5px}footer{font-size:9px;color:#aabdaa;text-align:center;margin-top:10px}footer span{margin:0 9px;color:#d4b77a}#veil[hidden]{display:none}#veil{position:fixed;inset:0;background:#102621c7;display:grid;place-items:center;padding:18px}#panel{background:#304b41;color:#e6eacf;width:min(100%,370px);max-height:85vh;overflow:auto;padding:17px;border:1px solid #9eb293;border-top:5px solid #b8c9a9;box-shadow:0 12px 40px #142c26}#close{margin-left:auto;font-size:23px}#panel p{font-size:11px;color:#bdcfba}#searchForm{display:flex;gap:6px;margin:11px 0}input{min-width:0;flex:1;padding:8px;color:#f1edce;background:#233d36;border:1px solid #738c76;border-radius:2px}.tag{margin:9px 0}#presets{display:flex;flex-wrap:wrap;gap:5px}#presets button,#results button{border:1px solid #677f6c;border-radius:3px;padding:4px 8px}#results button{display:block;text-align:left;width:100%;margin:4px 0}#results small{color:#b7c6af;margin-left:8px}::-webkit-scrollbar{width:5px}::-webkit-scrollbar-thumb{background:#5f7a69;border-radius:4px}@media(min-width:520px){.picture:before{padding-top:67%}.picture{aspect-ratio:auto}}@media(max-width:360px){.desk{padding:0 9px 9px}.issue{font-size:8px}.reading canvas{width:92px;height:34px}.cap>span{font-size:8px}}
+/* Touch-safe controls and a compact landscape view. */
+#musicToggle{font-size:18px;padding:4px 5px;opacity:.65}#musicToggle.on{color:#1e5947;font-weight:bold;opacity:1}
+.musicBox{margin:11px 0 0;padding:8px 10px;background:#314d45;border:1px solid #61796b;border-radius:5px}
+.musicBox .cap button{margin-left:auto;background:#d5dbb8;color:#2e493e;border-radius:3px;padding:5px 10px}
+.volume{display:flex;align-items:center;gap:9px;font-size:11px;color:#d2d8b7}.volume input{width:100%;min-width:30px;accent-color:#e3c580;padding:0;border:0}
+#locRow{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:10px 0}.musicBox .cap span{margin-right:4px}
+#locRow button,#coordForm button{border:1px solid #a2bc96;background:#456755;border-radius:4px;padding:6px 7px;font-size:12px}
+#useLocation{color:#243f38;background:#d6d9a9!important}#locHint{font-size:11px;color:#d9dfba;line-height:1.4}
+#coordDetails{margin:12px 0;color:#cde0c6;font-size:12px}#coordForm{display:flex;gap:4px;margin-top:8px}#coordForm input{width:35%;padding:6px 3px}#results button{white-space:normal;line-height:1.4}#results button small{display:block;margin:3px 0;word-break:break-word}
+body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right);padding-bottom:env(safe-area-inset-bottom)}
+[hidden]{display:none!important}
+@media(pointer:coarse){button{min-height:40px}#themes button{min-height:44px}.nav button{min-width:34px}.nav #dayBtn{min-width:52px}#refresh,#musicToggle{min-width:37px}header{height:45px}#days button{min-height:44px}.controls button{min-height:38px}#timeline{padding-top:13px;padding-bottom:13px}#bars{height:56px}#panel{max-height:84vh}#panel input{font-size:16px}#locRow button{min-height:44px}.volume input{height:35px}}
+@media(max-width:390px){.brand{font-size:12px;letter-spacing:1px;gap:5px}.issue{font-size:8px}.station button{font-size:23px;max-width:176px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.reading{right:10px}.reading canvas{max-width:110px;object-fit:contain}}
+@media(max-width:340px){.issue{display:none}header #musicToggle{margin-left:auto}#themes button{font-size:10px}.controls span{font-size:9px}}
+/* Independent, slow scenery carousel. Default choice remains manual. */
+#sceneAuto{margin-left:auto;min-height:28px;padding:4px 8px;border:1px solid #758c76;border-radius:4px;background:#304a42;color:#e7eacc;font-size:11px;white-space:nowrap}
+#sceneAuto.on{background:#d4bc82;color:#263c33;font-weight:bold;border-color:#ecd296}
+#sceneAuto:hover{border-color:#ebc989}
+#sceneRate{letter-spacing:.15px;white-space:nowrap}
+@media(pointer:coarse){#sceneAuto{min-height:40px;font-size:12px;padding:6px 10px}}
+@media(max-width:340px){#sceneRate{font-size:8px}#sceneAuto{padding:4px 5px;font-size:10px}}
+/* Small location badge and more refined music controls. */
+.regionLine{max-width:min(206px,48vw);font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#f1e8c7;letter-spacing:.12px;margin:-1px 0 4px;text-shadow:0 1px #243a44}
+.locationPin{display:inline-block;color:#ddce8d;font-size:.67em;margin-right:4px;vertical-align:3px}
+.station button{max-width:min(230px,53vw);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#musicNext{margin-left:auto!important;padding:3px 7px!important;background:transparent!important;color:#e5e5c0!important;border:1px solid #78917b!important;font-size:13px}
+#musicMute{margin-left:3px!important}
+#musicMode{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;font-size:10px}
+@media(max-width:390px){.regionLine{max-width:50vw;font-size:9px}.station button{max-width:51vw}}
+.volume input[type=range]{-webkit-appearance:none;appearance:none;height:5px;min-height:5px;padding:0;margin:10px 0;border:0;border-radius:4px;background:linear-gradient(90deg,#e8c77b var(--pct,30%),#607d69 var(--pct,30%))}
+.volume input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;border:2px solid #e8deb9;width:14px;height:14px;border-radius:2px;background:#c9ab66;box-shadow:0 1px 2px #203833}
+@media(pointer:coarse){.volume input[type=range]{height:8px;margin:13px 0}.volume input[type=range]::-webkit-slider-thumb{width:22px;height:22px}}
+.musicBox{background:linear-gradient(125deg,#36544a,#2e4841)}
+/* Quiet scene interaction: a small glint, not an extra dashboard. */
+#clockContext{font-family:Consolas,"Microsoft YaHei UI",monospace;color:#f0e7cd;font-size:9px;letter-spacing:0;max-width:145px;text-align:right;white-space:nowrap}
+.reading #measure{color:#d5dac5;margin-top:1px;font-size:9px}
+.plate>span:first-child{min-width:0;max-width:60%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.plateRight{display:flex;align-items:center;gap:6px;white-space:nowrap;flex-shrink:0}
+#albumOpen{padding:3px 5px;border:1px solid #c9d4ae90;border-radius:3px;background:rgba(33,64,56,.93);color:#f2efd0;font-family:Consolas,"Microsoft YaHei UI",monospace;font-size:10px;line-height:1.2}
+#albumOpen:hover{border-color:#f3d691;color:#ffe7ac}
+#albumCount{color:#e8c873}
+#sceneHotspot{position:absolute;transform:translate(-50%,-50%);width:40px;height:40px;min-height:40px;border:0;background:transparent;display:grid;place-items:center;z-index:3;color:#fff3c3;text-shadow:0 0 5px #c9ae71;touch-action:manipulation}
+#sceneHotspot span{width:16px;height:16px;display:grid;place-items:center;font:17px Consolas,monospace;line-height:1;color:#fff0a9;background:rgba(72,72,49,.46);border:1px solid #f5dd8b91;border-radius:2px;animation:fieldGlint 2.8s ease-in-out infinite}
+#sceneHotspot.collected span{animation:none;color:#d4dcb9;background:rgba(38,72,59,.70);border-color:#b6cba0a8}
+#sceneHotspot:focus-visible span,#sceneHotspot:hover span{border:1px solid #fff0b5;filter:drop-shadow(0 0 4px #f3cf80)}
+@keyframes fieldGlint{0%,100%{opacity:.70;transform:scale(.91)}50%{opacity:1;transform:scale(1.10)}}
+#postcardToast{z-index:5;position:absolute;bottom:42px;left:50%;transform:translateX(-50%);max-width:90%;width:max-content;padding:7px 9px;color:#ffe9b5;background:#1f4039e9;border:1px solid #d4bc82a0;border-radius:4px;font-size:12px;line-height:1.35;text-align:center;pointer-events:none;box-shadow:0 3px 12px #192e2a77}
+.postcardHint{margin:4px 0 0;color:#b7c5a7;font-size:10px;line-height:1.4;letter-spacing:.3px}
+#postcardVeil{position:fixed;z-index:15;inset:0;background:#102621d7;display:grid;place-items:center;padding:14px}
+.postcardPanel{color:#e5eccd;background:#304b42;max-width:430px;width:100%;max-height:88vh;overflow:auto;border:1px solid #99b28e;border-top:4px solid #dabb79;border-radius:5px;padding:14px;box-shadow:0 12px 40px #102a23}
+#albumClose{margin-left:auto;font-size:24px;line-height:1}
+.albumSummary{font-family:Consolas,"Microsoft YaHei UI",monospace;color:#e4cd93;font-size:11px;margin:7px 0}
+.albumHelp{font-size:11px;line-height:1.55;color:#c8d5b8;margin:8px 0 12px}
+#postcardGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.postcardEmpty{grid-column:1/-1;text-align:center;color:#becdb4;background:#263f38;border:1px dashed #73907b;border-radius:4px;padding:22px 14px;line-height:1.6}
+.postcardMini{min-width:0;overflow:hidden;background:#e2d8ba;color:#29463b;border:1px solid #d6cca8;border-radius:4px;box-shadow:0 3px 6px #193b3447}
+.postcardMini img{display:block;width:100%;aspect-ratio:240/220;object-fit:cover;image-rendering:pixelated;border-bottom:2px solid #9f9d79;background:#49695e}
+.letterText{padding:6px 7px 8px}.letterHeader{display:flex;align-items:center;gap:4px;justify-content:space-between}
+.letterHeader b{font-size:11px;line-height:1.3;overflow-wrap:anywhere}.removeCard{font-size:18px;min-width:18px;padding:0 1px;color:#6f735c}
+.letterMeta,.letterNote{font-size:10px;line-height:1.45;margin:4px 0}
+.letterSource{font-size:9px;display:inline-block;border:1px solid #82977d;padding:2px 4px;border-radius:2px;color:#365747;letter-spacing:0}
+.letterRegion{display:block;font-size:9px;color:#667b62;line-height:1.3;word-break:break-word}
+@media(pointer:coarse){#sceneHotspot{width:48px;height:48px;min-height:48px}#albumOpen{min-height:30px}#albumClose{min-height:40px;min-width:40px}.removeCard{min-height:30px;min-width:28px}}
+@media(max-width:360px){.plate{left:8px;right:8px;bottom:7px}.plateRight{gap:4px}#albumOpen{font-size:9px;padding:3px 4px}#clockContext{font-size:8px;max-width:125px}.plate>span:first-child{max-width:51%;font-size:9px}.postcardPanel{padding:10px}}
+@media(prefers-reduced-motion:reduce){#sceneHotspot span{animation:none!important}}
+.dayWeather{display:flex;align-items:center;gap:4px;white-space:nowrap}.dayGlyph{display:inline-block;color:#d8c88d;width:13px;text-align:center;font-family:"Segoe UI Symbol","Arial Unicode MS",sans-serif;font-size:12px;font-style:normal}
+@media(max-width:340px){.dayWeather{gap:3px}.dayGlyph{width:11px;font-size:10px}}
+.exportCard{display:block;margin-top:6px;width:100%;border:1px solid #788f76;border-radius:3px;background:#d4dabb;color:#345347;padding:4px;font-size:10px;text-align:center;font-weight:bold}
+.exportCard:hover{background:#c4d1aa}
+@media(pointer:coarse){.exportCard{min-height:34px}}
+#albumFeedback{font-size:11px;padding:6px;margin:5px 0;border:1px solid #b3c292;border-radius:3px;background:#244339;color:#fae3a7}
+/* Local weather stays the default. World art lives behind a separate blind-box tab. */
+.viewTabs{display:grid;grid-template-columns:1fr 1fr;gap:5px;padding:6px 11px;background:#29463e;border-bottom:1px solid #567467}
+.viewTabs button{border:1px solid #648475;border-radius:4px;padding:6px 5px;color:#cbd9bb;font-size:12px;font-weight:bold}
+.viewTabs button[aria-selected="true"]{background:#d9dfbb;color:#2c4d41;border-color:#d8dfc3}
+#weatherView[hidden],#worldView[hidden]{display:none!important}
+.worldBanner{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 13px 8px}
+.worldBanner b{display:block;color:#e9e7c7;font-size:16px;letter-spacing:.6px}.worldBanner small{display:block;font:9px Consolas,"Microsoft YaHei UI",monospace;color:#aabfae;margin-top:3px;letter-spacing:.6px}
+.worldBanner>span{font-size:10px;color:#e2cc91;border:1px solid #a39163;border-radius:3px;padding:4px 5px;white-space:nowrap}
+.worldPicture{position:relative}.worldPicture #worldArt{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
+.worldLabel{position:absolute;left:16px;top:13px;display:flex;flex-direction:column;color:#ffeec9;pointer-events:none;text-shadow:0 2px #314747;max-width:84%}
+.worldLabel small{font-size:11px;letter-spacing:.7px;color:#e0e4c2}.worldLabel b{font-size:26px;font-weight:700;margin-top:4px}.worldLabel span{font-size:11px;margin-top:3px;color:#f5dbad}
+.worldDesk{padding:11px 13px 14px}.travelNote{background:#34534a;border:1px solid #587966;padding:9px 11px;font-size:12px;line-height:1.6;color:#dce4c4;border-radius:4px;min-height:38px}
+.worldReveal{margin:12px 0 10px}
+#worldRandom{width:100%;min-height:46px;background:#dace97;border:1px solid #eadba3;color:#314c40;font-size:15px;font-weight:bold;letter-spacing:1px;border-radius:5px;box-shadow:0 2px 0 #9c936a}
+#worldRandom:hover{background:#eddda4}#worldRandom:active{transform:translateY(1px);box-shadow:none}
+.phasePicker{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+.phasePicker button{border:1px solid #6c8975;min-height:36px;border-radius:4px;background:#315148;color:#e0e5c7;font-size:12px}
+.phasePicker button.on{background:#d6dfb7;color:#2f4a3e;font-weight:bold;border-color:#d6dcb7}
+.worldCollect{margin:10px 0;display:flex;align-items:center;justify-content:space-between;gap:6px;color:#afc1a7;font-size:10px}
+#worldCollectBtn{border:1px solid #9cba95;color:#e8e9c9;font-size:12px;padding:6px 10px;border-radius:3px;background:#44644f}
+.worldMusic{margin-top:15px;padding:9px;background:#345147;border:1px solid #667f6a;border-radius:4px}
+.worldMusic p{font-size:10px;color:#b0c3ad;margin:5px 0 2px;line-height:1.5}
+.worldMusic .cap span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1;min-width:0;color:#c0d3b8;font-size:10px}
+.worldMusic .cap button{border:1px solid #819b80;border-radius:3px;padding:5px 7px;font-size:11px;color:#e7eac9}.worldMusic .cap button:disabled{opacity:.4}
+#worldMusicToggle{background:#d7dfba;color:#385543!important}
+#worldAlbumOpen{padding:3px 5px;border:1px solid #c9d4ae90;border-radius:3px;background:rgba(33,64,56,.93);color:#f2efd0;font-size:10px}
+#worldAlbumCount{color:#e8c873}
+#worldHotspot{position:absolute;transform:translate(-50%,-50%);width:40px;height:40px;min-height:40px;border:0;background:transparent;display:grid;place-items:center;z-index:3;color:#fff3c3;touch-action:manipulation}
+#worldHotspot span{width:16px;height:16px;display:grid;place-items:center;font:17px Consolas,monospace;color:#fff0a9;background:rgba(72,72,49,.46);border:1px solid #f5dd8b91;border-radius:2px;animation:fieldGlint 2.8s ease-in-out infinite}
+#worldHotspot.collected span{animation:none;color:#c5d5a9;border-color:#b6cba0a8}
+#worldToast{z-index:5;position:absolute;bottom:42px;left:50%;transform:translateX(-50%);max-width:90%;width:max-content;padding:7px 9px;color:#ffe9b5;background:#1f4039e9;border:1px solid #d4bc82a0;border-radius:4px;font-size:12px;text-align:center;pointer-events:none}
+#musicNext{white-space:nowrap;font-size:10px!important}#musicMode{min-width:0}
+@media(pointer:coarse){.viewTabs button{min-height:40px}#worldRandom{min-height:50px}.phasePicker button{min-height:42px}#worldCollectBtn,.worldMusic .cap button{min-height:39px}#worldHotspot{min-height:48px;width:48px;height:48px}#worldAlbumOpen{min-height:30px}}
+@media(max-width:340px){.worldDesk{padding:8px 10px}.worldLabel b{font-size:21px}.worldBanner b{font-size:14px}.worldBanner small{font-size:8px}.worldBanner>span{font-size:9px}.worldMusic .cap button{padding:4px 5px}}
+@media(prefers-reduced-motion:reduce){#worldHotspot span{animation:none!important}}/* v2.6 festive desk and a 12-ornament evergreen; local weather remains sober. */
+#themes{flex-wrap:wrap!important;gap:5px}#themes button{min-width:20%;flex:1 1 20%}
+.christmasBanner{background:linear-gradient(120deg,#395346,#253c39);border-bottom:1px solid #6f876e}.christmasBanner b{color:#f3dfb4}.christmasBanner small{color:#d1d5b6}
+.unwrapSteps{display:flex;gap:5px;justify-content:space-between;margin-top:9px}.unwrapSteps span{flex:1;padding:5px 3px;border:1px solid #557160;color:#839d8e;border-radius:4px;text-align:center;font-size:10px}.unwrapSteps span.current{border-color:#c4a16a;color:#ffe3aa;background:#5c4e42;font-weight:700}.unwrapSteps span.done{color:#e2e7be;background:#476852;border-color:#88a27c}
+#worldRandom{background:#d6b876;color:#263e34;box-shadow:0 2px #937b54}#worldRandom:disabled{opacity:.45;cursor:wait}
+.treeLaunch{display:flex;align-items:stretch;gap:8px;margin:9px 0}.treeLaunch button{border:1px solid #a0ad80;border-radius:5px;padding:8px;color:#f2e7be;background:#3f624f;min-height:40px}.treeLaunch #treeOpen{flex:1;text-align:left;padding:7px 10px}.treeLaunch strong{font-size:11px;float:right;line-height:18px;color:#f1ce85}.treeLaunch #sfxToggle{min-width:65px;font-size:11px}#sfxToggle[aria-pressed="false"]{background:#2d4640;color:#b8c7b5;border-color:#688575}#boxFeedback{color:#e6d7a0;font-size:11px;line-height:1.5;margin:8px 0;background:#34554a;border-left:2px solid #cdb278;padding:7px}
+#treeVeil[hidden]{display:none}#treeVeil{position:fixed;inset:0;display:grid;place-items:center;background:#122922dc;padding:9px;z-index:30}#treePanel{background:#304b41;color:#e8edce;width:min(100%,430px);max-height:94vh;overflow:auto;border:1px solid #bdc6a0;border-top:4px solid #d6b876;padding:12px;box-shadow:0 10px 25px #142c26;border-radius:5px}#treePanel .cap button{font-size:22px;padding:3px 8px}#treeSummary{font-size:11px;color:#cddbbd;margin:6px 0 10px}#treePicture{position:relative;aspect-ratio:240/250;width:min(100%,340px);margin:0 auto;border:1px solid #829b85;overflow:hidden;background:#243b39}#treeArt,#ornaments{position:absolute;inset:0;width:100%;height:100%}#treeArt{image-rendering:pixelated}#ornaments{pointer-events:none}.ornament,.ornamentEmpty{position:absolute;transform:translate(-50%,-50%);display:grid;place-items:center;border-radius:50%;width:32px;height:32px;min-height:32px!important;font-size:20px;background:var(--ball,#d9bd9b);border:2px solid #fff0c9;color:#33493f;box-shadow:0 1px 3px #22392d;pointer-events:auto;text-shadow:0 1px #f0dfb6}.ornament:before{content:"";position:absolute;width:10px;height:6px;top:-7px;left:50%;transform:translateX(-50%);background:#c6ad75;border:1px solid #e5da9b;border-radius:3px 3px 0 0}.ornament:hover,.ornament:focus-visible{outline:2px solid #fff6c7;outline-offset:2px}.ornamentEmpty{pointer-events:none;width:13px;height:13px;min-height:0!important;background:transparent;border:1px dashed #d0d3bd80;box-shadow:none}
+.treeNav{display:flex;justify-content:space-between;align-items:center;gap:5px;margin:10px 0 6px;font-size:11px;color:#dddbb4}.treeNav button,.treeLandmark{border:1px solid #8da385;padding:6px 9px;border-radius:4px;background:#4a6753;color:#eae8c8}.treeNav button:disabled{opacity:.33;cursor:default}#treeHint{font-size:11px;color:#b8ccba;line-height:1.5;margin:6px 0 9px}#treeLegend{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}#treeLegend>p{grid-column:1/-1;color:#b6cabb;font-size:11px;margin:4px 0}.treeLandmark{text-align:left;font-size:11px;word-break:break-word;min-height:35px}
+@media(max-width:360px){.ornament{width:28px;height:28px;min-height:28px!important;font-size:17px}#treePanel{padding:9px}.treeNav button{padding:5px}.treeNav span{font-size:10px}.treeLaunch strong{font-size:10px}}
+@media(prefers-reduced-motion:reduce){#worldHotspot span,.ornament,#sceneHotspot span{animation:none!important;transition:none!important}}
+#treePicture:before{content:"";display:block;padding-top:104.1667%} #treePicture{aspect-ratio:auto!important}
+
+/* 2.7. A compact field desk with a legible sky overlay and a keyboard-friendly picker. */
+body {font-family:"Microsoft YaHei UI","Microsoft YaHei","PingFang SC",sans-serif}
+button {min-height:24px;min-width:24px;transition:transform .14s ease,opacity .14s ease;touch-action:manipulation}
+button:active:not(:disabled):not(.ornament):not(#sceneHotspot):not(#worldHotspot){transform:scale(.965)}
+button:focus-visible,#timeline:focus-visible,input:focus-visible,summary:focus-visible {outline:2px solid #ffda8d;outline-offset:1px}
+header{gap:7px}header .brand{letter-spacing:1px}#refresh,#musicToggle{width:29px;min-height:29px;padding:0;line-height:1}
+.vellum{background:linear-gradient(180deg,rgba(13,35,48,.61),rgba(13,35,48,.28) 25%,transparent 53%,transparent 82%,rgba(12,31,36,.48))}
+.station,.reading,.plateRight,.worldLabel{text-shadow:0 1px 2px #122f38ad}
+.station{top:17px}.station button{margin:3px 0 1px;line-height:1.28;font-size:30px;letter-spacing:1px}
+.regionLine{color:#f3f1d5;line-height:1.4;margin:1px 0 3px;font-size:11px}
+.weatherword{margin-top:5px;font-size:14px}.stamp{font-size:12px}
+.reading canvas{max-width:34vw;filter:drop-shadow(0 2px 0 rgba(24,53,62,.26))}
+.reading #clock{font-size:19px;letter-spacing:1px}#clockContext,.reading #measure{font-size:10px;color:#fff3d5}
+.plate{letter-spacing:.3px}.plate>span:first-child,.plateRight #phase{border-radius:2px}
+.plateRight #phase{padding:3px 5px;background:rgba(23,48,44,.70);color:#ececce}
+.statusline{font-size:11px}.cap b{letter-spacing:.55px}.cap #hourReadout{font-size:12px;color:#f1cc88;letter-spacing:0;font-weight:bold}
+.nav button{min-width:26px}.controls span{font-size:11px}.controls button{min-height:27px;padding:3px 8px}
+#themes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+#themes:has(> :nth-child(7)){grid-template-columns:repeat(4,minmax(0,1fr))}
+#themes button{min-height:32px}#days button{min-height:34px}
+#themes button.on{background:#d0dcb5;border-color:#e0e6c1}
+#timeline{padding:8px 1px 6px}.axis{font-size:10px}.bar.sel{background:#f5c580}
+#veil{z-index:35;padding:12px}#panel{width:min(100%,390px);max-height:90vh;padding:14px 16px 16px;border-radius:6px;overscroll-behavior:contain}
+#panel .cap>b{font-size:16px}#panel .cap>span{letter-spacing:1px}#panel #close{line-height:1.1;min-width:30px;min-height:30px}
+#panel p{font-size:11px;line-height:1.6;margin:7px 0}
+#panel #searchForm{margin:8px 0 3px}#searchForm button{font-size:13px;background:#d9e1ba;color:#24473e;border-color:#dce3bf;min-width:58px;font-weight:bold}
+#q{width:100%;padding:9px 10px;font-size:15px}#q::placeholder,#coordForm input::placeholder{color:#a4bda8}
+#searchHint{color:#f0d499;font-size:11px;line-height:1.45;margin:8px 0 6px;letter-spacing:0}#searchHint:empty,#results:empty{display:none}
+#results button{padding:7px 10px;background:#38584d;border-color:#648978;font-size:14px;line-height:1.5;font-weight:bold}
+#results button:hover,#results button:focus{background:#486c5b}#results button small{font-size:11px;color:#d6dfc9;font-weight:normal;margin:1px 0}
+#locRow{margin:13px 0 5px}#locRow button{padding:7px 11px;font-size:13px}#locHint:empty{display:none}
+#coordDetails summary{cursor:pointer;min-height:26px;line-height:26px;color:#e7dfb9}
+.presetHeading{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #557465;padding:8px 0 6px}
+.presetHeading b{font-size:12px}#moreCities{font-size:11px;color:#e4cf99;padding:3px 0 3px 6px}
+#presets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+#presets button{min-width:0;overflow-wrap:anywhere;padding:6px 2px;font-size:12px;line-height:1.4}
+#presets:not(.expanded)>:nth-child(n+13){display:none}
+#presets.expanded>:nth-child(n+13):nth-child(-n+18){grid-column:span 2}
+#panel,#postcardVeil .postcardPanel,#treePanel{animation:deskEnter .19s ease both}
+@keyframes deskEnter{from{transform:translateY(7px);opacity:0}to{transform:translateY(0);opacity:1}}
+@media (max-width:390px){
+ .station{left:12px;top:13px}.station button{font-size:25px}.eyebrow{font-size:8px;letter-spacing:1.15px}.reading{top:14px;right:12px}
+ .stamp,.regionLine{font-size:10px}.weatherword{font-size:12px}.reading #clock{font-size:17px}
+ #clockContext,.reading #measure,.plateRight #phase{font-size:9px}.statusline,.controls span{font-size:10px}
+ #panel{padding:12px}#panel .cap>b{font-size:15px}
+}
+@media (max-width:350px){.controls span{font-size:9px}.cap #hourReadout{font-size:10px}.nav button{padding:0 2px}.plateRight #phase{display:none}}
+@media(pointer:coarse){
+ button,.controls button,.nav button,#sceneAuto,#themes button,#refresh,#musicToggle,.viewTabs button,#albumOpen,#worldAlbumOpen,#sceneHotspot,#worldHotspot,#worldCollectBtn,.phasePicker button,.worldMusic .cap button,.treeLaunch button,.treeLandmark,.exportCard,#panel #close,#albumClose,.removeCard,#coordDetails summary{min-width:44px;min-height:44px}
+ #coordDetails summary{line-height:44px}#q,#coordForm input{font-size:16px;min-height:44px}
+ header{height:48px;padding:0 10px}.issue{font-size:8px}.plate{bottom:6px}.plateRight #phase{display:none}
+ .controls{flex-wrap:wrap}.controls span{white-space:nowrap}.cap>span#hourReadout{font-size:11px}
+ .nav button{padding:0 3px}.nav #dayBtn{min-width:52px}
+ .volume input[type=range]{height:44px;margin:0;background-size:100% 7px;background-repeat:no-repeat;background-position:center}
+ .ornament:after{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px}
+ #presets button{min-height:44px}.postcardMini .removeCard{margin:-7px -7px -7px 0}
+}
+@media(pointer:coarse) and (max-width:375px){.issue{display:none}#musicToggle{margin-left:auto}.card{padding-left:7px;padding-right:7px}.card .cap{gap:3px}.nav{gap:0}.cap b{letter-spacing:0}.controls button{padding:3px 6px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* The gift itself is the primary control. Keep the sky and village unobstructed. */
+#worldView{--paper:#e7c175;--deep:#172f31;--trim:#816f4b;background:var(--deep)}
+#worldView[data-gift=frost]{--paper:#b4dce0;--trim:#65949d}
+#worldView[data-gift=wreath]{--paper:#d4df9e;--trim:#7d986a}
+#worldView[data-gift=bell]{--paper:#f5b698;--trim:#ae6d65}
+#tabWorld[aria-selected=true]{background:#f0d49b;color:#513730;border-color:#ffe6b2}
+.christmasBanner{display:none}
+.worldPicture{border-color:var(--trim)}
+.worldPicture .vellum{background:linear-gradient(180deg,rgba(12,27,45,.42),transparent 28%,transparent 81%,rgba(16,39,44,.27))}
+.worldLabel{left:17px;top:16px;max-width:calc(100% - 32px);color:#fff0cd;text-shadow:0 2px 1px #192f42}
+.worldLabel b{letter-spacing:1px;font-size:25px;line-height:1.28}
+.worldLabel small{font-size:12px;letter-spacing:1px;color:#f6d58e}
+.worldLabel span{font-size:11px;line-height:1.4;color:#efe7cc}
+#worldView:not(.opened) #worldIndex{display:none}
+#worldView:not(.opened) .plate>span:first-child{visibility:hidden}
+#worldView:not(.opened) .worldLabel{max-width:75%}
+#worldView.opened .worldPicture .vellum{background:linear-gradient(180deg,rgba(11,28,43,.61),transparent 43%,transparent 80%,rgba(12,34,37,.46))}
+#giftTouch{position:absolute;z-index:2;left:20%;top:31%;width:60%;height:53%;padding:0;touch-action:none;background:transparent;cursor:grab;-webkit-tap-highlight-color:transparent}
+#giftTouch:active{cursor:grabbing}#giftTouch:focus:not(:focus-visible){outline:0}
+#worldView .worldDesk{padding:14px 15px 15px}
+.travelNote{border:0;background:transparent;padding:0;font-size:13px;line-height:1.7;min-height:0;min-width:0;color:#e1e3c9}
+#worldView:not(.opened) .travelNote{text-align:center}
+.unwrapSteps{gap:5px;margin-top:12px}.unwrapSteps span{display:flex;align-items:center;justify-content:center;min-height:31px;padding:5px 1px;font-size:11px;color:#b1c6ba;border:0;border-top:2px solid #496761;border-radius:0}
+.unwrapSteps span.current{background:#243e3b;color:var(--paper);border-color:var(--paper)}.unwrapSteps span.done{background:transparent;color:#bdd4b7;border-color:#91b29a}
+#worldView.opened .unwrapSteps{display:none}
+.worldReveal{margin:11px 0}.worldReveal #worldRandom{font-size:16px;letter-spacing:2px;min-height:46px;color:#243b35;background:var(--paper);border-color:#fff3c266;box-shadow:0 2px 0 var(--trim);transition:transform .14s,opacity .14s}
+.worldReveal #worldRandom:active{transform:scale(.98);box-shadow:none}
+.treeLaunch{margin-top:12px}.treeLaunch button{background:#2e5147;border-color:#64826b}.treeLaunch #treeOpen{text-align:left;font-size:13px}
+#boxFeedback{border-color:var(--paper);padding:7px 9px;background:#284942;line-height:1.6;color:#ffe3ab}
+#worldView.opened .worldDesk{display:flex;flex-direction:column}
+#worldView.opened .travelNote{order:1}#worldView.opened .phasePicker{order:2;margin-top:10px}
+#worldView.opened .worldCollect{order:3;margin:9px 0 1px}#worldView.opened #boxFeedback{order:4}
+#worldView.opened .worldReveal{order:5;margin:6px 0 1px}#worldView.opened .treeLaunch{order:6}
+#worldView.opened .worldMusic{order:7;margin-top:4px}#worldView.opened footer{order:8}
+.worldMusic{background:#27443f;border-color:#466b5b}.worldMusic p{font-size:11px;line-height:1.6}
+#worldMusicMode{letter-spacing:0}.worldMusic .cap button{white-space:nowrap}
+#treePanel .cap button{margin-left:auto}#treePanel .cap span{letter-spacing:.25px}
+#ornaments .ornament{padding:0;width:38px;height:38px;border:2px solid #f1d18d;box-shadow:0 0 0 2px #705336,0 3px 0 2px #213a3b;isolation:isolate}
+.ornament img{width:100%;height:100%;pointer-events:none;border-radius:50%;image-rendering:pixelated;display:block;overflow:hidden}
+#ornaments .ornament:hover,#ornaments .ornament:focus-visible{transform:translate(-50%,-50%) scale(1.08)}
+#treeLegend .treeLandmark{border-color:#78957c;background:#36574a;line-height:1.45}
+@media(max-width:390px){.worldLabel{left:13px;top:13px}.worldLabel b{font-size:21px;letter-spacing:.5px}.worldLabel small,.worldLabel span{font-size:10px}.unwrapSteps span{font-size:10px}#worldView .worldDesk{padding:12px 10px}.worldMusic p{font-size:10px}}
+@media(max-width:360px){#ornaments .ornament{width:32px;height:32px}#treePanel .cap span{display:none}.worldLabel b{font-size:19px}.worldCollect span{max-width:48%}}
+
+#treeBells,#treeSparkles{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;image-rendering:pixelated}
+.treeBell{position:absolute;transform:translate(-50%,-50%);pointer-events:auto;width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:50%;touch-action:manipulation}
+.treeBell canvas{width:34px;height:36px;transform-origin:50% 12%;image-rendering:pixelated;filter:drop-shadow(0 2px 0 #18272e9c)}
+#treeBells .treeBell:active:not(:disabled){transform:translate(-50%,-50%)}
+.treeBell.ringing canvas{animation:bellKnock .38s ease-out both}
+.treeBell.lit canvas,.treeBell:hover canvas,.treeBell:focus-visible canvas{filter:drop-shadow(0 0 4px #ffd777)}
+@keyframes bellKnock{0%{transform:rotate(0)}22%{transform:rotate(-27deg)}52%{transform:rotate(22deg)}76%{transform:rotate(-11deg)}100%{transform:rotate(0)}}
+#treeStar{position:absolute;left:50%;top:6.8%;width:54px;height:54px;transform:translate(-50%,-50%) scale(.6);opacity:0;background:radial-gradient(circle,#fffbd0 0%,#fff5ab77 30%,transparent 70%);pointer-events:none;transition:opacity .22s,transform .33s}
+.starry #treeStar{opacity:1;transform:translate(-50%,-50%) scale(1.35)}
+#treeChimeStatus{margin:7px 0 1px;text-align:center;color:#ffe3a5;font-size:12px}
+@media(max-width:360px){.treeBell canvas{width:29px;height:31px}}

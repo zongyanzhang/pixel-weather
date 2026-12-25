@@ -1,0 +1,16 @@
+# 示例文件，刻意不放入 .github/workflows；待用户审核和许可后才可启用。
+name: iOS simulator build
+on:
+  workflow_dispatch:
+jobs:
+  simulator-build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare audited shared web assets
+        run: python3 ios/prepare_assets.py
+      - name: Build simulator only, not a signed device IPA
+        run: >
+          xcodebuild -project ios/PixelWeather.xcodeproj -scheme PixelWeather
+          -configuration Debug -destination 'generic/platform=iOS Simulator'
+          -derivedDataPath ios/DerivedData CODE_SIGNING_ALLOWED=NO build

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.pixelweather.fieldstation" android:versionCode="9" android:versionName="2.7-review">
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34" />
+  <uses-permission android:name="android.permission.INTERNET"/>
+  <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+  <uses-feature android:name="android.hardware.location" android:required="false"/>
+  <application android:label="像素天气" android:icon="@drawable/station" android:theme="@style/StationTheme" android:allowBackup="false" android:usesCleartextTraffic="false" android:supportsRtl="true">
+    <provider android:name=".PostcardProvider" android:authorities="com.pixelweather.fieldstation.postcards" android:exported="false" android:grantUriPermissions="true"/>
+    <activity android:name=".StationActivity" android:exported="true" android:configChanges="orientation|screenSize|keyboardHidden">
+      <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+    </activity>
+  </application>
+</manifest>

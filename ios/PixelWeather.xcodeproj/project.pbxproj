@@ -1,0 +1,63 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ classes = {};
+ objectVersion = 56;
+ objects = {
+ /* Begin PBXBuildFile section */
+ 0000000000000000000000C8 /* AppDelegate.swift in sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000064 /* AppDelegate.swift */; };
+ 0000000000000000000000C9 /* StationController.swift in sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000065 /* StationController.swift */; };
+ 0000000000000000000000CA /* WeatherStore.swift in sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000066 /* WeatherStore.swift */; };
+ 0000000000000000000000CB /* Playlist.swift in sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000067 /* Playlist.swift */; };
+ 0000000000000000000000CC /* Assets.xcassets in resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000068 /* Assets.xcassets */; };
+ 0000000000000000000000CD /* LaunchScreen.storyboard in resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000069 /* LaunchScreen.storyboard */; };
+ 0000000000000000000000CE /* PrivacyInfo.xcprivacy in resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000006A /* PrivacyInfo.xcprivacy */; };
+ 0000000000000000000000CF /* Web in resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000006B /* Web */; };
+ 0000000000000000000000D0 /* NativeAudio in resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000006C /* NativeAudio */; };
+ /* End PBXBuildFile section */
+ /* Begin PBXFileReference section */
+ 000000000000000000000006 /* PixelWeather.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PixelWeather.app; sourceTree = BUILT_PRODUCTS_DIR; };
+ 000000000000000000000064 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDelegate.swift"; sourceTree = "<group>"; };
+ 000000000000000000000065 /* StationController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "StationController.swift"; sourceTree = "<group>"; };
+ 000000000000000000000066 /* WeatherStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WeatherStore.swift"; sourceTree = "<group>"; };
+ 000000000000000000000067 /* Playlist.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Playlist.swift"; sourceTree = "<group>"; };
+ 000000000000000000000068 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+ 000000000000000000000069 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = "LaunchScreen.storyboard"; sourceTree = "<group>"; };
+ 00000000000000000000006A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = "PrivacyInfo.xcprivacy"; sourceTree = "<group>"; };
+ 00000000000000000000006B /* Web */ = {isa = PBXFileReference; lastKnownFileType = folder; path = "Web"; sourceTree = "<group>"; };
+ 00000000000000000000006C /* NativeAudio */ = {isa = PBXFileReference; lastKnownFileType = folder; path = "NativeAudio"; sourceTree = "<group>"; };
+ 00000000000000000000006D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+ /* End PBXFileReference section */
+ /* Begin PBXFrameworksBuildPhase section */
+ 000000000000000000000009 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+ /* End PBXFrameworksBuildPhase section */
+ /* Begin PBXGroup section */
+ 000000000000000000000003 = {isa = PBXGroup; children = (000000000000000000000004,000000000000000000000005); sourceTree = "<group>"; };
+ 000000000000000000000004 /* PixelWeather */ = {isa = PBXGroup; children = (000000000000000000000064,000000000000000000000065,000000000000000000000066,000000000000000000000067,000000000000000000000068,000000000000000000000069,00000000000000000000006A,00000000000000000000006B,00000000000000000000006C,00000000000000000000006D); path = PixelWeather; sourceTree = "<group>"; };
+ 000000000000000000000005 /* Products */ = {isa = PBXGroup; children = (000000000000000000000006); name = Products; sourceTree = "<group>"; };
+ /* End PBXGroup section */
+ /* Begin PBXNativeTarget section */
+ 000000000000000000000002 /* PixelWeather */ = {isa = PBXNativeTarget; buildConfigurationList = 00000000000000000000000B; buildPhases = (000000000000000000000007,000000000000000000000009,000000000000000000000008); buildRules = (); dependencies = (); name = PixelWeather; productName = PixelWeather; productReference = 000000000000000000000006; productType = "com.apple.product-type.application"; };
+ /* End PBXNativeTarget section */
+ /* Begin PBXProject section */
+ 000000000000000000000001 /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = YES; LastSwiftUpdateCheck = 1600; LastUpgradeCheck = 1600; TargetAttributes = {000000000000000000000002 = {CreatedOnToolsVersion = 16.0; ProvisioningStyle = Automatic; }; }; }; buildConfigurationList = 00000000000000000000000A; compatibilityVersion = "Xcode 14.0"; developmentRegion = "zh-Hans"; hasScannedForEncodings = 0; knownRegions = ("zh-Hans", en, Base); mainGroup = 000000000000000000000003; productRefGroup = 000000000000000000000005; projectDirPath = ""; projectRoot = ""; targets = (000000000000000000000002); };
+ /* End PBXProject section */
+ /* Begin PBXResourcesBuildPhase section */
+ 000000000000000000000008 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (0000000000000000000000CC,0000000000000000000000CD,0000000000000000000000CE,0000000000000000000000CF,0000000000000000000000D0); runOnlyForDeploymentPostprocessing = 0; };
+ /* End PBXResourcesBuildPhase section */
+ /* Begin PBXSourcesBuildPhase section */
+ 000000000000000000000007 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (0000000000000000000000C8,0000000000000000000000C9,0000000000000000000000CA,0000000000000000000000CB); runOnlyForDeploymentPostprocessing = 0; };
+ /* End PBXSourcesBuildPhase section */
+ /* Begin XCBuildConfiguration section */
+ 00000000000000000000000C = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; ENABLE_USER_SCRIPT_SANDBOXING = YES; IPHONEOS_DEPLOYMENT_TARGET = 15.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_OBJC_ARC = YES; CLANG_WARN_DOCUMENTATION_COMMENTS = YES; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES; GCC_OPTIMIZATION_LEVEL = 0; ONLY_ACTIVE_ARCH = YES; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
+ 00000000000000000000000D = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; ENABLE_USER_SCRIPT_SANDBOXING = YES; IPHONEOS_DEPLOYMENT_TARGET = 15.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_OBJC_ARC = YES; CLANG_WARN_DOCUMENTATION_COMMENTS = YES; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; SWIFT_COMPILATION_MODE = wholemodule; VALIDATE_PRODUCT = YES; }; name = Release; };
+ 00000000000000000000000E = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 9; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = PixelWeather/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 15.0; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks"); MARKETING_VERSION = 2.7; PRODUCT_BUNDLE_IDENTIFIER = com.pixelweather.fieldstation.ios; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
+ 00000000000000000000000F = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 9; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = PixelWeather/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 15.0; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks"); MARKETING_VERSION = 2.7; PRODUCT_BUNDLE_IDENTIFIER = com.pixelweather.fieldstation.ios; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; SWIFT_COMPILATION_MODE = wholemodule; }; name = Release; };
+ /* End XCBuildConfiguration section */
+ /* Begin XCConfigurationList section */
+ 00000000000000000000000A = {isa = XCConfigurationList; buildConfigurations = (00000000000000000000000C,00000000000000000000000D); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+ 00000000000000000000000B = {isa = XCConfigurationList; buildConfigurations = (00000000000000000000000E,00000000000000000000000F); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+ /* End XCConfigurationList section */
+ };
+ rootObject = 000000000000000000000001;
+}
