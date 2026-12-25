@@ -33,4 +33,4 @@
 
 ## 隐私与版权
 
-默认不获取设备位置。获得授权后立即舍入坐标，用户确认才请求天气；收藏与偏好仅保存在本机。天气由 [Open-Meteo](https://open-meteo.com/) 提供，地名源自 GeoNames（CC BY 4.0）。原创景观不嵌入网络照片。音乐与地名的来源、授权和署名详见 [NOTICE.md](NOTICE.md) 与 `music/sources.json`。第三方材料按各自授权处理；本项目尚未另行指定开源许可。
+默认不获取设备位置。获得授权后立即舍入坐标，用户确认才请求天气；收藏与偏好仅保存在本机。天气由 [Open-Meteo](https://open-meteo.com/) 提供，地名源自 GeoNames（CC BY 4.0）。原创景观不嵌入网络照片。音乐与地名的来源、授权和署名详见 [NOTICE.md](NOTICE.md) 与 `music/sources.json`。第三方材料按各自授权处理；本项目原创程序代码和文档采用 [MIT License](LICENSE)。第三方音乐、地名数据、外部服务及各自权利仍按其原有许可处理，详情见 NOTICE.md。
